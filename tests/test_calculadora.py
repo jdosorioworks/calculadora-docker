@@ -8,6 +8,7 @@ from app.app import app, procesar_calculo
 # ==========================================
 
 def test_procesar_suma():
+    assert procesar_calculo(100, 50, "suma") == 150.0
     assert procesar_calculo(10, 25, "suma") == 35.0
     assert procesar_calculo(-5, 5, "suma") == 0.0
 
